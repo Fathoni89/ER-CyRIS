@@ -1,0 +1,121 @@
+{
+  "rules_sha256": "77737ffaf6322639d5a58ae2ac6457e7e4889b15c22c4abeb1f86776336bf06d",
+  "n": 4,
+  "matched": 4,
+  "cases": [
+    {
+      "id": "R1-POLICY-CONFLICT-01",
+      "fn": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "conflict",
+        "missing": [],
+        "matches": null,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_CONFLICT"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_CONFLICT"
+        ],
+        "actionable": false
+      },
+      "match": true
+    },
+    {
+      "id": "R1-POLICY-CONFLICT-02",
+      "fn": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "conflict",
+        "missing": [
+          "MISSING_ASSET"
+        ],
+        "matches": null,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_CONFLICT",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_CONFLICT",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "match": true
+    },
+    {
+      "id": "R1-DENIAL-UNKNOWN-EXISTING",
+      "fn": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "denied",
+        "approval": "unknown",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "match": true
+    },
+    {
+      "id": "R1-ALLOWED-UNKNOWN-EXISTING",
+      "fn": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "allowed",
+        "approval": "unknown",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "match": true
+    }
+  ],
+  "limitations": [
+    "Constructed expected outcomes and code based on same written specification, not independent validation.",
+    "Two authorization cases repeat existing T6-02 and T6-06; not additional unique cases.",
+    "Input policy conflict is supplied as a state; actual organization policy records are not parsed or verified.",
+    "No M5 risk calculation or action execution; no full M1-M6 claim."
+  ]
+}

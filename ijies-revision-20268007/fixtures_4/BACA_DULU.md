@@ -1,0 +1,11 @@
+# Audit cakupan kasus M4 untuk penelitian ER-CyRIS
+
+Paket ini terpisah dan tidak mengganti paket atau hasil terdahulu. Acuan aturan ialah paper BEEI_V2_Fathoni(6).docx dengan SHA-256 1a18d7f908129453882e346f370ca3ceea41d3448358eb979416d97cb9fae96c, bagian 2.5.3 dan Table 4. Jika paper telah diubah sejak versi ini, hasil harus dicocokkan lagi dengan versi baru.
+
+Arsip sebelumnya memuat 31 entri: 14 M4, 9 handoff M5–M6, dan 8 otorisasi M6. Program audit memeriksa kesamaan hash kode/masukan dengan hasil arsip, mengulang 31 kasus tanpa menimpa arsip, lalu memetakan 14 kasus M4 ke lima prioritas Table 4. M4-03 dan M4-05 masukan sama sehingga 14 entri = 13 masukan unik. Hasil audit dan detail setiap kasus ada di hasil_audit.json dan hasil_ringkas.csv.
+
+Empat kasus tambahan dibuat dari kekosongan spesifik: kelengkapan tidak tersedia, non-kandidat dengan kelengkapan tidak tersedia, kegagalan sumber bersamaan dengan field kritis hilang, dan kegagalan sumber bersamaan dengan kelengkapan tidak tersedia. Masukan dan keluaran harapan ditetapkan di audit_cakupan.py; hasil aktual dicatat dalam JSON dan CSV. Ini bukan data SIUTER yang baru. Hasil tidak otomatis membuktikan implementasi penuh, keaslian log, ketepatan ancaman atau validitas operasional.
+
+Semua fungsi menggunakan status kandidat, source_ok, status critical_missing, skor margin, skor penjelasan, dan kelengkapan yang sudah diberikan; fungsi tidak memeriksa log asal, model, penjelasan SHAP atau daftar fitur yang sebenarnya. Kelengkapan None merupakan contoh nilai yang tidak tersedia; tidak membuktikan pemeriksaan otomatis terhadap daftar fitur yang hilang. Script dan expected cases diturunkan dari spesifikasi yang sama, sehingga kesesuaian kasus konstruksi tidak menjadi validasi independen atau reliabilitas statistik menyeluruh.
+
+Reproduksi di Python 3.10+: ekstrak ZIP ke direktori baru dan jalankan `python audit_cakupan.py`. Program mengulang fungsi dari rules_original.py yang merupakan salinan arsip; hasil_audit.json dan hasil_ringkas.csv pada direktori ekstrak akan ditulis ulang, arsip asli tidak berubah. Hash sumber asli terverifikasi terhadap hasil arsip; input contoh, ambang dan kode alasan disimpan lengkap dalam JSON.

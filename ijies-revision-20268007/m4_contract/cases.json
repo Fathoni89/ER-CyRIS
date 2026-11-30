@@ -1,0 +1,562 @@
+[
+  {
+    "id": "C01-score-missing",
+    "input": {
+      "p": null,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_UNAVAILABLE"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "\u00a72.5.1 detector prerequisite"
+  },
+  {
+    "id": "C02-score-invalid-range",
+    "input": {
+      "p": 1.1,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "\u00a72.5.1 detector prerequisite"
+  },
+  {
+    "id": "C03-score-nan",
+    "input": {
+      "p": {
+        "nonfinite": "nan"
+      },
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "numeric validity convention"
+  },
+  {
+    "id": "C04-threshold-missing",
+    "input": {
+      "p": 0.9,
+      "theta": null,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_THRESHOLD_UNAVAILABLE"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "\u00a72.5.1 detector prerequisite"
+  },
+  {
+    "id": "C05-threshold-one",
+    "input": {
+      "p": 0.9,
+      "theta": 1,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_THRESHOLD_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "Eq2 requires theta<1"
+  },
+  {
+    "id": "C06-both-detector-inputs-invalid",
+    "input": {
+      "p": null,
+      "theta": 1,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_UNAVAILABLE",
+        "DETECTOR_THRESHOLD_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "concurrent validation failures"
+  },
+  {
+    "id": "C07-below-threshold-with-other-missing",
+    "input": {
+      "p": 0.49,
+      "theta": 0.5,
+      "source_ok": null,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "no_alert",
+      "priority": 1,
+      "reasons": [
+        "BELOW_DETECTOR_THRESHOLD"
+      ],
+      "downstream_skipped": true
+    },
+    "basis": "priority1 skips candidate-only predicates"
+  },
+  {
+    "id": "C08-all-equalities",
+    "input": {
+      "p": 0.75,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.95,
+      "explanation": 0.7,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "accept",
+      "priority": 4,
+      "reasons": [],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C09-margin-low",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C10-explanation-low",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C11-both-technical-fail",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C12-completeness-low",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C13-source-unverified",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C14-critical-missing",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C15-completeness-missing",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C16-explanation-missing-strong-margin",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C17-explanation-missing-weak-margin",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C18-source-q-x-missing",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "concurrent reason retention; fixes archived early-return gap"
+  },
+  {
+    "id": "C19-critical-and-three-low-values",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C20-completeness-invalid",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": -1,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_INVALID"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "implementation validity convention"
+  },
+  {
+    "id": "C21-explanation-invalid",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 2,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_INVALID"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "invalid explanation unavailable; X false without numeric imputation"
+  },
+  {
+    "id": "C22-source-unknown",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": null,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Table 4"
+  },
+  {
+    "id": "C23-critical-state-unknown",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": null,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_INPUT_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "implementation validity convention; unknown must not pass"
+  },
+  {
+    "id": "C24-candidate-equality",
+    "input": {
+      "p": 0.5,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "basis": "Eq2 candidate uses >= and d=0"
+  }
+]

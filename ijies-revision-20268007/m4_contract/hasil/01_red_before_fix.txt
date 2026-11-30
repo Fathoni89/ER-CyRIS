@@ -1,0 +1,14 @@
+F
+======================================================================
+FAIL: test_concurrent_source_completeness_and_explanation_reasons (__main__.ContractTests.test_concurrent_source_completeness_and_explanation_reasons)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/572fc83f4d67/verifikasi_m4_20261130/tests/test_contract.py", line 15, in test_concurrent_source_completeness_and_explanation_reasons
+    self.assertEqual(set(result['reasons']),set(c['expected']['reasons']))
+AssertionError: Items in the second set but not the first:
+'EXPLANATION_UNAVAILABLE'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)

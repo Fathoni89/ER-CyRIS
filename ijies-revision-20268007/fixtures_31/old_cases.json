@@ -1,0 +1,382 @@
+[
+  {
+    "id": "M4-01",
+    "method": "m4",
+    "input": {
+      "candidate": false,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "no_alert",
+      "reasons": [
+        "BELOW_DETECTOR_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-02",
+    "method": "m4",
+    "input": {
+      "candidate": false,
+      "source_ok": false,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "no_alert",
+      "reasons": [
+        "BELOW_DETECTOR_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-03",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": false,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    }
+  },
+  {
+    "id": "M4-04",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": true,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    }
+  },
+  {
+    "id": "M4-05",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": false,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    }
+  },
+  {
+    "id": "M4-06",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "accept",
+      "reasons": []
+    }
+  },
+  {
+    "id": "M4-07",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.3,
+      "explanation": 0.5,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-08",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.5,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "warn",
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-09",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.3,
+      "explanation": 0.85,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "warn",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-10",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": 0.85,
+      "completeness": 0.9
+    },
+    "expected": {
+      "status": "warn",
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-11",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.3,
+      "explanation": 0.5,
+      "completeness": 0.9
+    },
+    "expected": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    }
+  },
+  {
+    "id": "M4-12",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.5,
+      "explanation": 0.7,
+      "completeness": 0.95
+    },
+    "expected": {
+      "status": "accept",
+      "reasons": []
+    }
+  },
+  {
+    "id": "M4-13",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.8,
+      "explanation": null,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "warn",
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ]
+    }
+  },
+  {
+    "id": "M4-14",
+    "method": "m4",
+    "input": {
+      "candidate": true,
+      "source_ok": true,
+      "critical_missing": false,
+      "margin": 0.3,
+      "explanation": null,
+      "completeness": 1.0
+    },
+    "expected": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ]
+    }
+  },
+  {
+    "id": "M6-01",
+    "method": "m6",
+    "input": {
+      "recommendation": "none",
+      "authority_available": null,
+      "permitted": null,
+      "approved": null,
+      "prior_reason": "RISK_NOT_COMPUTABLE"
+    },
+    "expected": {
+      "status": "NO_ACTIONABLE_RECOMMENDATION",
+      "reason": "RISK_NOT_COMPUTABLE",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-02",
+    "method": "m6",
+    "input": {
+      "recommendation": "recommendation",
+      "authority_available": false,
+      "permitted": null,
+      "approved": null,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "AUTHORIZATION_UNAVAILABLE",
+      "reason": "AUTHORITY_EVIDENCE_UNAVAILABLE",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-03",
+    "method": "m6",
+    "input": {
+      "recommendation": "recommendation",
+      "authority_available": true,
+      "permitted": false,
+      "approved": false,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "AUTHORIZATION_BLOCKED",
+      "reason": "ROLE_OR_ACTION_NOT_PERMITTED",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-04",
+    "method": "m6",
+    "input": {
+      "recommendation": "recommendation",
+      "authority_available": true,
+      "permitted": false,
+      "approved": true,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "AUTHORIZATION_BLOCKED",
+      "reason": "ROLE_OR_ACTION_NOT_PERMITTED",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-05",
+    "method": "m6",
+    "input": {
+      "recommendation": "recommendation",
+      "authority_available": true,
+      "permitted": true,
+      "approved": false,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "PENDING_AUTHORIZATION",
+      "reason": "APPROVAL_NOT_VERIFIED",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-06",
+    "method": "m6",
+    "input": {
+      "recommendation": "recommendation",
+      "authority_available": true,
+      "permitted": true,
+      "approved": true,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "AUTHORIZED_FOR_HUMAN_EXECUTION",
+      "reason": "AUTHORIZATION_VERIFIED",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-07",
+    "method": "m6",
+    "input": {
+      "recommendation": "conflict",
+      "authority_available": null,
+      "permitted": null,
+      "approved": null,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "POLICY_CONFLICT",
+      "reason": "MULTIPLE_PLAYBOOK_MATCHES",
+      "actual_action": null
+    }
+  },
+  {
+    "id": "M6-08",
+    "method": "m6",
+    "input": {
+      "recommendation": "no_match",
+      "authority_available": null,
+      "permitted": null,
+      "approved": null,
+      "prior_reason": null
+    },
+    "expected": {
+      "status": "ESCALATE_FOR_REVIEW",
+      "reason": "NO_PLAYBOOK_MATCH",
+      "actual_action": null
+    }
+  }
+]

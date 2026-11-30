@@ -1,0 +1,14 @@
+F
+======================================================================
+FAIL: test_simultaneous_failures_retain_explanation_reason (__main__.OldContractGap.test_simultaneous_failures_retain_explanation_reason)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/572fc83f4d67/verifikasi_m4_20261130/tests/test_old_reason_loss.py", line 9, in test_simultaneous_failures_retain_explanation_reason
+    self.assertEqual(set(r['reasons']),{'SOURCE_UNVERIFIED','COMPLETENESS_UNAVAILABLE','EXPLANATION_UNAVAILABLE'})
+AssertionError: Items in the second set but not the first:
+'EXPLANATION_UNAVAILABLE'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)

@@ -1,0 +1,2768 @@
+[
+  {
+    "id": "G01",
+    "old": {
+      "status": "accept",
+      "reasons": []
+    },
+    "new": {
+      "status": "accept",
+      "priority": 4,
+      "reasons": [],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G02",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G03",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G04",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G05",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G06",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G07",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G08",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G09",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G10",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G11",
+    "old": {
+      "status": "warn",
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G12",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G13",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G14",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G15",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G16",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G17",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G18",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G19",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G20",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G21",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G22",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G23",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G24",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G25",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G26",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G27",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G28",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G29",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G30",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G31",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G32",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G33",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G34",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G35",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G36",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G37",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G38",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G39",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G40",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G41",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G42",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G43",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G44",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G45",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G46",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G47",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G48",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G49",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G50",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G51",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G52",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G53",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G54",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G55",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G56",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G57",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G58",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G59",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G60",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G61",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G62",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G63",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G64",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G65",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G66",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G67",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": false
+  },
+  {
+    "id": "G68",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G69",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G70",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G71",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  },
+  {
+    "id": "G72",
+    "old": {
+      "status": "abstain",
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ]
+    },
+    "new": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "status_changed": false,
+    "reason_set_changed": true
+  }
+]

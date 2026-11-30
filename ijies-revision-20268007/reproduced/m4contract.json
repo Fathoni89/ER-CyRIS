@@ -1,0 +1,33 @@
+{
+  "version": "m4-contract-20261130-1",
+  "python": "3.12.14",
+  "explicit": {
+    "records": 24,
+    "matching": 24
+  },
+  "grid": {
+    "records": 72,
+    "matching": 72,
+    "generation": "2 source \u00d7 2 critical \u00d7 3 completeness \u00d7 3 explanation \u00d7 2 margin = 72"
+  },
+  "overlap_between_cohorts": 11,
+  "combined_unique_inputs": 85,
+  "old_new_common_grid": {
+    "status_changes": 0,
+    "reason_set_changes": 53
+  },
+  "hashes": {
+    "m4_contract.py": "39783284287df8abfb016c56a1b45a372a0c469390812fa8095ede1f11bd79bd",
+    "cases.json": "2f5fd1d32f2d2da46e6380e259f51d898ed61049b0ba93e32d09f8af175ce0a3",
+    "run_verification.py": "5a9924a06a9a6b16619f5dbdd6f1b9f4137529eb51be34575ebeb83df3ba2965",
+    "SPESIFIKASI_DAN_RENCANA.txt": "e5313b2398538a73329cbd652987907b98d2c8f9cac0dd207cbc52e0a79861c2",
+    "arsip_lama/rules.py": "77737ffaf6322639d5a58ae2ac6457e7e4889b15c22c4abeb1f86776336bf06d"
+  },
+  "limits": [
+    "supplied evidence only; no model, SHAP, source verification or risk calculation",
+    "expected results and implementation derive from same written specification",
+    "numeric invalidity and configuration rejection include declared implementation conventions",
+    "bounded grid is not all numeric combinations or all M1-M6 conditions",
+    "no independent event truth, decision benefit or statistical generalization"
+  ]
+}

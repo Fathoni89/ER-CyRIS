@@ -1,0 +1,871 @@
+{
+  "version": "0.3.0",
+  "executed_utc": "2026-10-29T00:51:47.141587+00:00",
+  "python": "3.12.14",
+  "hashes": {
+    "rules.py": "77737ffaf6322639d5a58ae2ac6457e7e4889b15c22c4abeb1f86776336bf06d",
+    "cases.json": "1468b0346e8dd4717edc919ee9769f774174f1cb978689bfb3c5f3f36d47ed40",
+    "run_cases.py": "abb2410e9bc062ecb2699f10fc004515f73f942ae0cf99f64512077b75b047c5",
+    "make_cases.py": "19ad6e26b4d77c32006049a1e314412472dd67cf2e9c169b4d110e1db2970c4c",
+    "old_cases.json": "c4a3d3fb177da73fb9adec06568da32e31e02f2bdc889a797d45e7d26d0b498a"
+  },
+  "total": 31,
+  "matched": 31,
+  "results": [
+    {
+      "id": "M4-01",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": false,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-02",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": false,
+        "source_ok": false,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-03",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": false,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-04",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": true,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-05",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": false,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-06",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "accept",
+        "reasons": []
+      },
+      "actual": {
+        "status": "accept",
+        "reasons": []
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-07",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.3,
+        "explanation": 0.5,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-08",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.5,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-09",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.3,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "warn",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-10",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 0.9
+      },
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "warn",
+        "reasons": [
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-11",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.3,
+        "explanation": 0.5,
+        "completeness": 0.9
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD",
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD",
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-12",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.5,
+        "explanation": 0.7,
+        "completeness": 0.95
+      },
+      "expected": {
+        "status": "accept",
+        "reasons": []
+      },
+      "actual": {
+        "status": "accept",
+        "reasons": []
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-13",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": null,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "actual": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "M4-14",
+      "reference": "Table 4",
+      "function": "m4",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.3,
+        "explanation": null,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-01",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "no_alert",
+        "policy": "valid",
+        "missing": [],
+        "matches": null,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "no_alert",
+        "reasons": [],
+        "actionable": false
+      },
+      "actual": {
+        "status": "no_alert",
+        "reasons": [],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-02",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "warn",
+        "policy": "valid",
+        "missing": [],
+        "matches": null,
+        "m4_reason": "MARGIN_BELOW_THRESHOLD"
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-03",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "abstain",
+        "policy": "valid",
+        "missing": [],
+        "matches": null,
+        "m4_reason": "SOURCE_UNVERIFIED"
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-04",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "unavailable",
+        "missing": [
+          "MISSING_ASSET"
+        ],
+        "matches": null,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_UNAVAILABLE",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_UNAVAILABLE",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-05",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "invalid",
+        "missing": [
+          "MISSING_THREAT"
+        ],
+        "matches": null,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_INVALID",
+          "MISSING_THREAT"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_INVALID",
+          "MISSING_THREAT"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-06",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "valid",
+        "missing": [
+          "MISSING_SCENARIO",
+          "MISSING_ASSET"
+        ],
+        "matches": null,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "REQUEST_MORE_EVIDENCE",
+        "reasons": [
+          "MISSING_SCENARIO",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "REQUEST_MORE_EVIDENCE",
+        "reasons": [
+          "MISSING_SCENARIO",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-07",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "valid",
+        "missing": [],
+        "matches": 0,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "NO_PLAYBOOK_MATCH"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "NO_PLAYBOOK_MATCH"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-08",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "valid",
+        "missing": [],
+        "matches": 2,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "POLICY_CONFLICT",
+        "reasons": [
+          "MULTIPLE_PLAYBOOK_MATCHES"
+        ],
+        "actionable": false
+      },
+      "actual": {
+        "status": "POLICY_CONFLICT",
+        "reasons": [
+          "MULTIPLE_PLAYBOOK_MATCHES"
+        ],
+        "actionable": false
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T5-09",
+      "reference": "Table 5",
+      "function": "handoff",
+      "input": {
+        "m4_status": "accept",
+        "policy": "valid",
+        "missing": [],
+        "matches": 1,
+        "m4_reason": null
+      },
+      "expected": {
+        "status": "RECOMMENDATION_AVAILABLE",
+        "reasons": [
+          "UNIQUE_PLAYBOOK_MATCH_ASSUMED"
+        ],
+        "actionable": true
+      },
+      "actual": {
+        "status": "RECOMMENDATION_AVAILABLE",
+        "reasons": [
+          "UNIQUE_PLAYBOOK_MATCH_ASSUMED"
+        ],
+        "actionable": true
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-01",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": false,
+        "permission": "unknown",
+        "approval": "unknown",
+        "prior_reason": "MISSING_ASSET"
+      },
+      "expected": {
+        "status": "NO_ACTIONABLE_RECOMMENDATION",
+        "reasons": [
+          "MISSING_ASSET"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "NO_ACTIONABLE_RECOMMENDATION",
+        "reasons": [
+          "MISSING_ASSET"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-02",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "denied",
+        "approval": "unknown",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-03",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "denied",
+        "approval": "granted",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-04",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "unknown",
+        "approval": "unknown",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-05",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "unknown",
+        "approval": "granted",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-06",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "allowed",
+        "approval": "unknown",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-07",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "allowed",
+        "approval": "pending",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "PENDING_AUTHORIZATION",
+        "reasons": [
+          "APPROVAL_NOT_GRANTED"
+        ],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "PENDING_AUTHORIZATION",
+        "reasons": [
+          "APPROVAL_NOT_GRANTED"
+        ],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    },
+    {
+      "id": "T6-08",
+      "reference": "Table 6",
+      "function": "authorize",
+      "input": {
+        "actionable": true,
+        "permission": "allowed",
+        "approval": "granted",
+        "prior_reason": null
+      },
+      "expected": {
+        "status": "AUTHORIZED_FOR_HUMAN_EXECUTION",
+        "reasons": [],
+        "actual_action": null
+      },
+      "actual": {
+        "status": "AUTHORIZED_FOR_HUMAN_EXECUTION",
+        "reasons": [],
+        "actual_action": null
+      },
+      "match": true,
+      "error": null
+    }
+  ]
+}

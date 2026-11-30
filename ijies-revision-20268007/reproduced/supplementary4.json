@@ -1,0 +1,995 @@
+{
+  "executed_utc": "2026-11-30T00:09:22.486361+00:00",
+  "python": "3.12.14",
+  "paper_snapshot_sha256": "1a18d7f908129453882e346f370ca3ceea41d3448358eb979416d97cb9fae96c",
+  "source_hashes": {
+    "rules_original.py": "77737ffaf6322639d5a58ae2ac6457e7e4889b15c22c4abeb1f86776336bf06d",
+    "cases_original.json": "1468b0346e8dd4717edc919ee9769f774174f1cb978689bfb3c5f3f36d47ed40",
+    "results_original.json": "ba0e41a892c0bed8751a21aa858f3e446e333027378f91ff2cc15ba7e8cbc07a"
+  },
+  "archived_entries": 31,
+  "rerun_match_count": 31,
+  "by_function": {
+    "m4": 14,
+    "handoff": 9,
+    "authorize": 8
+  },
+  "m4_entries": 14,
+  "m4_unique_inputs": 13,
+  "duplicates": [
+    [
+      "M4-03",
+      "M4-05"
+    ]
+  ],
+  "priority_coverage": {
+    "1": [
+      "M4-01",
+      "M4-02"
+    ],
+    "2": [
+      "M4-03",
+      "M4-04",
+      "M4-05"
+    ],
+    "3": [
+      "M4-07",
+      "M4-11",
+      "M4-14"
+    ],
+    "4": [
+      "M4-06",
+      "M4-12"
+    ],
+    "5": [
+      "M4-08",
+      "M4-09",
+      "M4-10",
+      "M4-13"
+    ]
+  },
+  "extra_cases": [
+    {
+      "id": "M4-BARU-01",
+      "description": "Nilai kelengkapan tidak tersedia pada kandidat; semua kondisi lain valid",
+      "input": {
+        "candidate": true,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": null
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "COMPLETENESS_UNAVAILABLE"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "COMPLETENESS_UNAVAILABLE"
+        ]
+      },
+      "match": true
+    },
+    {
+      "id": "M4-BARU-02",
+      "description": "Non-kandidat diprioritaskan meskipun nilai kelengkapan tidak tersedia",
+      "input": {
+        "candidate": false,
+        "source_ok": true,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": null
+      },
+      "expected": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "match": true
+    },
+    {
+      "id": "M4-BARU-03",
+      "description": "Sumber tidak terverifikasi dan field kritis hilang secara bersamaan",
+      "input": {
+        "candidate": true,
+        "source_ok": false,
+        "critical_missing": true,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": 1.0
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED",
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED",
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "match": true
+    },
+    {
+      "id": "M4-BARU-04",
+      "description": "Sumber tidak terverifikasi dan nilai kelengkapan tidak tersedia",
+      "input": {
+        "candidate": true,
+        "source_ok": false,
+        "critical_missing": false,
+        "margin": 0.8,
+        "explanation": 0.85,
+        "completeness": null
+      },
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED",
+          "COMPLETENESS_UNAVAILABLE"
+        ]
+      },
+      "actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED",
+          "COMPLETENESS_UNAVAILABLE"
+        ]
+      },
+      "match": true
+    }
+  ],
+  "full_rerun": [
+    {
+      "id": "M4-01",
+      "function": "m4",
+      "expected": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-02",
+      "function": "m4",
+      "expected": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "no_alert",
+        "reasons": [
+          "BELOW_DETECTOR_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-03",
+      "function": "m4",
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "archived_actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "rerun_actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-04",
+      "function": "m4",
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "archived_actual": {
+        "status": "abstain",
+        "reasons": [
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "rerun_actual": {
+        "status": "abstain",
+        "reasons": [
+          "CRITICAL_FIELD_MISSING"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-05",
+      "function": "m4",
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "archived_actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "rerun_actual": {
+        "status": "abstain",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-06",
+      "function": "m4",
+      "expected": {
+        "status": "accept",
+        "reasons": []
+      },
+      "archived_actual": {
+        "status": "accept",
+        "reasons": []
+      },
+      "rerun_actual": {
+        "status": "accept",
+        "reasons": []
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-07",
+      "function": "m4",
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-08",
+      "function": "m4",
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-09",
+      "function": "m4",
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "warn",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "warn",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-10",
+      "function": "m4",
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "warn",
+        "reasons": [
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "warn",
+        "reasons": [
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-11",
+      "function": "m4",
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD",
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD",
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "rerun_actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_BELOW_THRESHOLD",
+          "COMPLETENESS_BELOW_THRESHOLD"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-12",
+      "function": "m4",
+      "expected": {
+        "status": "accept",
+        "reasons": []
+      },
+      "archived_actual": {
+        "status": "accept",
+        "reasons": []
+      },
+      "rerun_actual": {
+        "status": "accept",
+        "reasons": []
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-13",
+      "function": "m4",
+      "expected": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "archived_actual": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "rerun_actual": {
+        "status": "warn",
+        "reasons": [
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "M4-14",
+      "function": "m4",
+      "expected": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "archived_actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "rerun_actual": {
+        "status": "abstain",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD",
+          "EXPLANATION_UNAVAILABLE"
+        ]
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-01",
+      "function": "handoff",
+      "expected": {
+        "status": "no_alert",
+        "reasons": [],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "no_alert",
+        "reasons": [],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "no_alert",
+        "reasons": [],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-02",
+      "function": "handoff",
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "MARGIN_BELOW_THRESHOLD"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-03",
+      "function": "handoff",
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "SOURCE_UNVERIFIED"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-04",
+      "function": "handoff",
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_UNAVAILABLE",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_UNAVAILABLE",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_UNAVAILABLE",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-05",
+      "function": "handoff",
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_INVALID",
+          "MISSING_THREAT"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_INVALID",
+          "MISSING_THREAT"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "RISK_POLICY_INVALID",
+          "MISSING_THREAT"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-06",
+      "function": "handoff",
+      "expected": {
+        "status": "REQUEST_MORE_EVIDENCE",
+        "reasons": [
+          "MISSING_SCENARIO",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "REQUEST_MORE_EVIDENCE",
+        "reasons": [
+          "MISSING_SCENARIO",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "REQUEST_MORE_EVIDENCE",
+        "reasons": [
+          "MISSING_SCENARIO",
+          "MISSING_ASSET"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-07",
+      "function": "handoff",
+      "expected": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "NO_PLAYBOOK_MATCH"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "NO_PLAYBOOK_MATCH"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "ESCALATE_FOR_REVIEW",
+        "reasons": [
+          "NO_PLAYBOOK_MATCH"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-08",
+      "function": "handoff",
+      "expected": {
+        "status": "POLICY_CONFLICT",
+        "reasons": [
+          "MULTIPLE_PLAYBOOK_MATCHES"
+        ],
+        "actionable": false
+      },
+      "archived_actual": {
+        "status": "POLICY_CONFLICT",
+        "reasons": [
+          "MULTIPLE_PLAYBOOK_MATCHES"
+        ],
+        "actionable": false
+      },
+      "rerun_actual": {
+        "status": "POLICY_CONFLICT",
+        "reasons": [
+          "MULTIPLE_PLAYBOOK_MATCHES"
+        ],
+        "actionable": false
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T5-09",
+      "function": "handoff",
+      "expected": {
+        "status": "RECOMMENDATION_AVAILABLE",
+        "reasons": [
+          "UNIQUE_PLAYBOOK_MATCH_ASSUMED"
+        ],
+        "actionable": true
+      },
+      "archived_actual": {
+        "status": "RECOMMENDATION_AVAILABLE",
+        "reasons": [
+          "UNIQUE_PLAYBOOK_MATCH_ASSUMED"
+        ],
+        "actionable": true
+      },
+      "rerun_actual": {
+        "status": "RECOMMENDATION_AVAILABLE",
+        "reasons": [
+          "UNIQUE_PLAYBOOK_MATCH_ASSUMED"
+        ],
+        "actionable": true
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-01",
+      "function": "authorize",
+      "expected": {
+        "status": "NO_ACTIONABLE_RECOMMENDATION",
+        "reasons": [
+          "MISSING_ASSET"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "NO_ACTIONABLE_RECOMMENDATION",
+        "reasons": [
+          "MISSING_ASSET"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "NO_ACTIONABLE_RECOMMENDATION",
+        "reasons": [
+          "MISSING_ASSET"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-02",
+      "function": "authorize",
+      "expected": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-03",
+      "function": "authorize",
+      "expected": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "AUTHORIZATION_BLOCKED",
+        "reasons": [
+          "ROLE_OR_ACTION_NOT_PERMITTED"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-04",
+      "function": "authorize",
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE",
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-05",
+      "function": "authorize",
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "PERMISSION_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-06",
+      "function": "authorize",
+      "expected": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "AUTHORIZATION_UNAVAILABLE",
+        "reasons": [
+          "APPROVAL_UNAVAILABLE"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-07",
+      "function": "authorize",
+      "expected": {
+        "status": "PENDING_AUTHORIZATION",
+        "reasons": [
+          "APPROVAL_NOT_GRANTED"
+        ],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "PENDING_AUTHORIZATION",
+        "reasons": [
+          "APPROVAL_NOT_GRANTED"
+        ],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "PENDING_AUTHORIZATION",
+        "reasons": [
+          "APPROVAL_NOT_GRANTED"
+        ],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    },
+    {
+      "id": "T6-08",
+      "function": "authorize",
+      "expected": {
+        "status": "AUTHORIZED_FOR_HUMAN_EXECUTION",
+        "reasons": [],
+        "actual_action": null
+      },
+      "archived_actual": {
+        "status": "AUTHORIZED_FOR_HUMAN_EXECUTION",
+        "reasons": [],
+        "actual_action": null
+      },
+      "rerun_actual": {
+        "status": "AUTHORIZED_FOR_HUMAN_EXECUTION",
+        "reasons": [],
+        "actual_action": null
+      },
+      "archived_match": true,
+      "rerun_match": true,
+      "unchanged_from_archived": true
+    }
+  ],
+  "limitations": [
+    "Case coverage mapping based on known supplied valid states and paper Table 4 from specified snapshot; paper may have been edited later.",
+    "Source, candidate, explanation and completeness are supplied; no raw log, model, actual source verification or SHAP is exercised.",
+    "Feature-list absence cannot be directly represented as separate input; completeness=None is one representative unavailable value.",
+    "Status and reasons agree on illustrative cases; cases and code derive from same specification, no independence or operational effectiveness claim.",
+    "Does not test all input domains, malformed data or end-to-end M1-M6."
+  ]
+}

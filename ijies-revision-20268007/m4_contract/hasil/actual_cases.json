@@ -1,0 +1,5654 @@
+[
+  {
+    "id": "C01-score-missing",
+    "cohort": "explicit",
+    "basis": "\u00a72.5.1 detector prerequisite",
+    "input": {
+      "p": null,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_UNAVAILABLE"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_UNAVAILABLE"
+      ],
+      "downstream_skipped": true,
+      "candidate": null,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C02-score-invalid-range",
+    "cohort": "explicit",
+    "basis": "\u00a72.5.1 detector prerequisite",
+    "input": {
+      "p": 1.1,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_INVALID"
+      ],
+      "downstream_skipped": true,
+      "candidate": null,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C03-score-nan",
+    "cohort": "explicit",
+    "basis": "numeric validity convention",
+    "input": {
+      "p": {
+        "nonfinite": "nan"
+      },
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_INVALID"
+      ],
+      "downstream_skipped": true,
+      "candidate": null,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C04-threshold-missing",
+    "cohort": "explicit",
+    "basis": "\u00a72.5.1 detector prerequisite",
+    "input": {
+      "p": 0.9,
+      "theta": null,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_THRESHOLD_UNAVAILABLE"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_THRESHOLD_UNAVAILABLE"
+      ],
+      "downstream_skipped": true,
+      "candidate": null,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C05-threshold-one",
+    "cohort": "explicit",
+    "basis": "Eq2 requires theta<1",
+    "input": {
+      "p": 0.9,
+      "theta": 1,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_THRESHOLD_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_THRESHOLD_INVALID"
+      ],
+      "downstream_skipped": true,
+      "candidate": null,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C06-both-detector-inputs-invalid",
+    "cohort": "explicit",
+    "basis": "concurrent validation failures",
+    "input": {
+      "p": null,
+      "theta": 1,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_UNAVAILABLE",
+        "DETECTOR_THRESHOLD_INVALID"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "DETECTION_UNAVAILABLE",
+      "priority": null,
+      "reasons": [
+        "DETECTOR_OUTPUT_UNAVAILABLE",
+        "DETECTOR_THRESHOLD_INVALID"
+      ],
+      "downstream_skipped": true,
+      "candidate": null,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C07-below-threshold-with-other-missing",
+    "cohort": "explicit",
+    "basis": "priority1 skips candidate-only predicates",
+    "input": {
+      "p": 0.49,
+      "theta": 0.5,
+      "source_ok": null,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "no_alert",
+      "priority": 1,
+      "reasons": [
+        "BELOW_DETECTOR_THRESHOLD"
+      ],
+      "downstream_skipped": true
+    },
+    "actual": {
+      "status": "no_alert",
+      "priority": 1,
+      "reasons": [
+        "BELOW_DETECTOR_THRESHOLD"
+      ],
+      "downstream_skipped": true,
+      "candidate": false,
+      "margin": null,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": null,
+        "D": null,
+        "X": null,
+        "Q": null
+      },
+      "comparisons": {
+        "margin": "not_evaluated",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "not_evaluated",
+        "critical_input": "not_evaluated"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C08-all-equalities",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.75,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.95,
+      "explanation": 0.7,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "accept",
+      "priority": 4,
+      "reasons": [],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "accept",
+      "priority": 4,
+      "reasons": [],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.5,
+      "explanation_value": 0.7,
+      "completeness_value": 0.95,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C09-margin-low",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C10-explanation-low",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C11-both-technical-fail",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C12-completeness-low",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C13-source-unverified",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C14-critical-missing",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C15-completeness-missing",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C16-explanation-missing-strong-margin",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C17-explanation-missing-weak-margin",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C18-source-q-x-missing",
+    "cohort": "explicit",
+    "basis": "concurrent reason retention; fixes archived early-return gap",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C19-critical-and-three-low-values",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C20-completeness-invalid",
+    "cohort": "explicit",
+    "basis": "implementation validity convention",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": -1,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_INVALID"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_INVALID"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C21-explanation-invalid",
+    "cohort": "explicit",
+    "basis": "invalid explanation unavailable; X false without numeric imputation",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 2,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_INVALID"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_INVALID"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C22-source-unknown",
+    "cohort": "explicit",
+    "basis": "Table 4",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": null,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C23-critical-state-unknown",
+    "cohort": "explicit",
+    "basis": "implementation validity convention; unknown must not pass",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": null,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_INPUT_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_INPUT_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "C24-candidate-equality",
+    "cohort": "explicit",
+    "basis": "Eq2 candidate uses >= and d=0",
+    "input": {
+      "p": 0.5,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G01",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "accept",
+      "priority": 4,
+      "reasons": [],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "accept",
+      "priority": 4,
+      "reasons": [],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G02",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G03",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G04",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G05",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G06",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G07",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G08",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G09",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G10",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G11",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "warn",
+      "priority": 5,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G12",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 3,
+      "reasons": [
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": false,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G13",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G14",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G15",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G16",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G17",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G18",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G19",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G20",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G21",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G22",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G23",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G24",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": true
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G25",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G26",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G27",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G28",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G29",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G30",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G31",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G32",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G33",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G34",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G35",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G36",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": true,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "pass",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G37",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G38",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G39",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G40",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G41",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G42",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G43",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G44",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G45",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G46",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G47",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G48",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G49",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G50",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G51",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G52",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G53",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G54",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": false,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "pass"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G55",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G56",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G57",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G58",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G59",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G60",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 1.0,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 1.0,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "pass",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G61",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G62",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G63",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G64",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G65",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G66",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": 0.94,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_BELOW_THRESHOLD",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": 0.94,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "fail",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G67",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G68",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.9,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.9,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": true,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "pass",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G69",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G70",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": 0.69,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_BELOW_THRESHOLD"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": 0.69,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "fail",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G71",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.9,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.8,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": true,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "pass",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  },
+  {
+    "id": "G72",
+    "cohort": "grid",
+    "basis": "source2 \u00d7 critical2 \u00d7 q3 \u00d7 x3 \u00d7 margin2",
+    "input": {
+      "p": 0.6,
+      "theta": 0.5,
+      "source_ok": false,
+      "critical_missing": true,
+      "completeness": null,
+      "explanation": null,
+      "tau_d": 0.5,
+      "tau_x": 0.7,
+      "tau_q": 0.95
+    },
+    "expected": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false
+    },
+    "actual": {
+      "status": "abstain",
+      "priority": 2,
+      "reasons": [
+        "SOURCE_UNVERIFIED",
+        "CRITICAL_FIELD_MISSING",
+        "COMPLETENESS_UNAVAILABLE",
+        "MARGIN_BELOW_THRESHOLD",
+        "EXPLANATION_UNAVAILABLE"
+      ],
+      "downstream_skipped": false,
+      "candidate": true,
+      "margin": 0.19999999999999996,
+      "explanation_value": null,
+      "completeness_value": null,
+      "predicates": {
+        "H": true,
+        "D": false,
+        "X": false,
+        "Q": false
+      },
+      "comparisons": {
+        "margin": "fail",
+        "explanation": "not_evaluated",
+        "completeness": "not_evaluated",
+        "source": "fail_or_unavailable",
+        "critical_input": "fail_or_unavailable"
+      }
+    },
+    "checks": {
+      "status": true,
+      "priority": true,
+      "reasons": true,
+      "downstream_skipped": true
+    },
+    "match": true
+  }
+]
