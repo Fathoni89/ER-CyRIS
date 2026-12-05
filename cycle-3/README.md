@@ -1,37 +1,18 @@
-# ER-CyRIS Cycle 3 — Institutional Validation and Prototype
+# ER-CyRIS — Cycle 3 historical institutional prototype
 
-Cycle 3 evaluates the integrated ER-CyRIS pipeline on institutional SIUTER/SIAKAD logs and connects technical evidence to explainability, risk translation, operational triage, near-real-time replay, dashboard presentation, and governance validation.
+This directory archives exploratory work with institutional SIUTER/SIAKAD logs, including a historical prototype, provisional risk mapping, near-real-time replay measurements, dashboard presentation, and a separate governance instrument. It does not establish independent end-to-end validation of the current M1–M6 architecture, the revised M4 rule, or organizational risk and response outcomes.
 
-## Primary research artifact
+## Historical notebook and source code
 
-`notebooks/ER_CyRIS_Siklus3_Corrected_Validation_v3_5_Gradio_Fixed2_UI_PUBLIC.ipynb`
+- [Public v3.5 notebook](notebooks/ER_CyRIS_Siklus3_Corrected_Validation_v3_5_Gradio_Fixed2_UI_PUBLIC.ipynb): historical prototype code; the notebook release excluded executed event-level outputs and temporary share URLs.
+- [Dashboard source](src/dashboard_gradio.py): Gradio/Plotly implementation for presentation of historical results.
+- [Governance instrument](src/governance_validation_round1.gs): form generator, distinct from respondent data or evidence of comparative reconstruction by analysts.
+- [Public log adapter template](src/siuter_log_to_dataset_public_template.py): template for log preparation, not a copy of the private converter.
 
-This public copy preserves the computational code of the latest v3.5 UI build while removing executed outputs that could expose institution-specific event records or temporary dashboard share URLs.
+The historical notebook documents temporal partitioning, preprocessing, detector fitting and calibration, stress testing, SHAP diagnostics, provisional risk mapping, triage, replay benchmarking, and dashboard generation. Treat each result according to its own data and protocol. The archived M7 → M3 arrow describes proposed feedback; it does not demonstrate automatic retraining.
 
-## Source code
+## Current framework and reproducibility
 
-- `src/dashboard_gradio.py` — Gradio/Plotly dashboard source used by the prototype.
-- `src/governance_validation_round1.gs` — Governance Expert Validation Round 1 form generator.
-- `src/siuter_log_to_dataset_public_template.py` — public-safe adapter template for institutional log preparation; this is intentionally not a verbatim release of the private converter.
+The [main README](../README.md#m1m6-decision-contracts) describes the current M1–M6 contracts. Use the [IJIES revision artifacts](../ijies-revision-20268007/) for constructed checks and the [reproducibility audit](../ijies-revision-20268007/reproducibility-audit-20261205/) for the public UNSW reconstruction and M3 lineage summary. The retrospective SIUTER comparison reused historical records under scenario assumptions and does not replace evaluation on new independent data.
 
-## Dashboard
-
-The live Cycle 3 dashboard is maintained separately from the source repository.
-
-**Live dashboard:** https://ercyris-bukti-siklus3.fathoni-ee4.workers.dev/
-
-## Governance validation boundary
-
-The public repository does not contain raw institutional logs, expert-response records, or embedded blinded-alert answer keys. The governance validation script is provided as a reproducible instrument definition without publishing respondent data.
-
-## Conceptual boundary
-
-The `M7 → M3` relationship is retained as a **proposed design-level feedback path**. It should not be read as demonstrated automatic pruning, automatic retraining, or closed-loop adaptation.
-
-## Main executed sequence
-
-The corrected notebook implements: leakage/conflict audit; chronological train–calibration–validation–test split; training-only preprocessing and contextual feature augmentation; optional training-only BorderlineSMOTE; XGBoost/Random Forest fitting; calibration and threshold selection; temporal test; Gaussian-noise stress testing; SHAP/FSS; diagnostic analysis; observable-evidence threat inference; provisional NIST-oriented risk mapping with CIA sensitivity analysis; operational triage; expert-validation export; near-real-time benchmark; and dashboard generation.
-
-## Data protection
-
-Sensitive institutional data remain outside this public repository. Derived, non-sensitive research artifacts may be released where appropriate.
+The [Cycle 3 dashboard](https://ercyris-bukti-siklus3.fathoni-ee4.workers.dev/) is a prototype for presenting historical outputs. Consult the [public data boundary](../docs/PUBLIC_DATA_BOUNDARY.md) for the separate handling of historical institutional artifacts. The notebook's output exclusions do not establish that all legacy files elsewhere in the repository have been reviewed for release.
