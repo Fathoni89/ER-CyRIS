@@ -20,7 +20,7 @@ The compressed file SHA-256 is verified against the archived summary before comp
 Scope: candidate-level paired checks use the 550 stored rows; detector F1 uses archived confusion counts.
 Average precision is copied from the archived summary, not independently recalculated.
 This script does not retrain a model, execute all 4500 predictions, recalculate SHAP or reconstruct the complete split manifest.
-The candidate CSV is not a complete split manifest. The archived manifest hash does not substitute for manifest contents.
+The original split manifest (unsw_locked_split_manifest.csv) and its protocol summary (unsw_lock_summary.json) are included in this directory. The manifest contains 34,500 records, including 4,500 file-2 holdout records. Its SHA-256 matches the archived experiment record. All 550 candidate-level entries match holdout records and labels in the manifest. The Table 8 reconstruction script uses archived outputs and does not rerun the full experiment.
 
 The two input files were retrieved from repository Fathoni89/ER-CyRIS at commit
 1f053ee40eb4d643f79dcd169e1201c4ec8193a4 under cycle-3/results/.
