@@ -1,7 +1,6 @@
 # Additional reproducibility audit for IJIES manuscript 20268007
 
 Prepared 5 December 2026. This is an additive package; it does not replace historical artifacts.
-Do not cite a live URL for this package until upload and commit verification.
 
 ## 1. Reconstruct the archived Table 8
 
@@ -57,12 +56,10 @@ From the repository root, the existing separately published package uses:
 python ijies-revision-20268007/reproduce_all.py
 ```
 
-That command runs constructed routing checks only. Its scope was inspected, but it was not rerun as part of this 5 December audit.
-It does not generate Table 8; use the separate command above.
+That command runs the constructed routing checks, not the Table 8 reconstruction. On 5 December 2026, the script was rerun from commit `f09f62da0090c23eb8a5a799013ad9cda1566cbd`. All four routing batches completed and seven unit tests passed. The rerun matched the recorded JSON results apart from execution timestamps and Python version metadata.
 
 ## 4. Publication and remaining evidence gaps
 
-Suggested additive repository location: ijies-revision-20268007/reproducibility-audit-20261205/.
-After upload, use the actual new commit SHA in manuscript, Supplement and response-letter URLs.
-Do not use the old snapshot SHA as a link to these new files, which are absent from that snapshot.
-The original split manifest has been recovered, and its SHA-256 matches the value recorded for the Table 8 experiment. The package supports reconstruction of Table 8 from archived outputs; the full experimental pipeline has not been rerun.
+When citing these materials, use a commit-pinned URL that contains the cited files. The checksum list covers this package's files, excluding `SHA256SUMS.json` itself.
+
+The package supports reconstruction of Table 8 from archived outputs and supplies the original split manifest. It does not rerun the full experimental pipeline or provide an independent evaluation of the revised M4 rule or a comparative analyst reconstruction study.

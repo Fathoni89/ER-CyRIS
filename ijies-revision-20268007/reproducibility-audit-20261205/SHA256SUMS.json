@@ -1,6 +1,6 @@
 {
   "Hasil_Audit_Jejak_M3.json": "8ec4f2f0e841d8463da8ad05cc3872d0216055f3dbf794f0aadbceb7e1989fa5",
-  "README.md": "28d658ee45a581d32988cc1c12dd63b99a569b6f7df181d514dcf1f8aa1ec175",
+  "README.md": "23b372fe0adbad63a86651bd8104493d61205bfb8bc1b93f1a5afd0b4d2db4ff",
   "audit_jejak_m3.py": "ec8b685039e334ed99fa226e4f3377fcac6801af31a8dbc11614a6ba3099ac23",
   "m3_m4.py": "43ac12c4aa086a31b03542026effe0f7ba58b0480ac77fad6ae1c2c173704b30",
   "recorded_output/table8_audit.json": "7c18af0a9acfba72f5ac7535409c21f239134764235fe98fdf1a4256c295d050",
@@ -8,5 +8,7 @@
   "reproduce_table8.py": "28bf721f85cbd4bace28c48cbc3c67f1e0780bcdac3408636a84509ff0b9fbed",
   "requirements-m3-audit.txt": "6979eeaed30ec7f45ff725f33240136e49c396fdf8a5ef12964fb2960c8a5d1e",
   "unsw_file2_holdout_final_instances.csv.gz": "88fa164af6880964f13f846f2746320fe868fa8b26bbfd56324f162c4b329595",
-  "unsw_file2_holdout_final_summary.json": "1900bfb93ff3fa6c4825f4d363ea9258aff58f6a1ea4d280db4368b3401fd679"
+  "unsw_file2_holdout_final_summary.json": "1900bfb93ff3fa6c4825f4d363ea9258aff58f6a1ea4d280db4368b3401fd679",
+  "unsw_lock_summary.json": "660fd8e8e343fbe691cad45b77eb7f423dbff66fb74e216ce32996737b51bf68",
+  "unsw_locked_split_manifest.csv": "3cf3c6254b0e0fc356c73516f1a4c0ae009086eeb28c386b0ef00a5a49e532fe"
 }
