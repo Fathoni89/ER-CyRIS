@@ -1,6 +1,6 @@
 # ER-CyRIS — Cycle 2 / Research Question 2
 
-**Current objective:** design the complete ER-CyRIS explainable AI framework **M1–M6**. This includes implementable input contracts, calculations, rule priorities and unavailable-input outputs for M5 (organizational risk) and M6 (authorized response). Cycle 3 supplies new independently checked cases and organization-specific registers to test those contracts; it is not where M5–M6 are first invented.
+**Current objective:** design the complete ER-CyRIS explainable AI framework **M1–M6**. This includes implementable input contracts, calculations, rule priorities and unavailable-input outputs for M5 (organizational risk) and M6 (authorized response). An independent evaluation of these contracts requires new, independently checked cases and organization-specific records. Available [Cycle 3 materials](../cycle-3/) are historical prototype and retrospective evidence.
 
 ## Keep the artifact families separate
 
@@ -12,6 +12,6 @@
 
 A revised source-aware M4 rule and its thresholds must be set during development and tested on **new** cases. The already inspected second UNSW file cannot become its confirmatory holdout after redesign. FSS measured as global top-k overlap does not establish local explanation fidelity.
 
-A separate Cycle 2 framework-design paper is in preparation. The published IJEECS result remains a valid publication about preprocessing and representation within its stated experimental scope; it is not a published validation of the entire M1–M6 chain. M5 requires an audited threat type, time-valid asset, unique approved likelihood scenario, CIA impacts and risk policy, or else returns an explicit noncomputable state. M6 requires a matching approved playbook, authority and approval record; a recommendation is not an executed action.
+The separate Cycle 2 framework-design manuscript, IJIES 20268007, is under revision. The [revision package](../ijies-revision-20268007/) documents constructed routing checks, and the [reproducibility audit](../ijies-revision-20268007/reproducibility-audit-20261205/) documents reconstruction of the archived Table 8 results and the recorded origin of the historical M3 scores. The published IJEECS result remains a valid publication about preprocessing and representation within its stated experimental scope; it is not a published validation of the entire M1–M6 chain. M5 requires an audited threat type, time-valid asset, unique approved likelihood scenario, CIA impacts and risk policy, or else returns an explicit noncomputable state. M6 requires a matching approved playbook, authority and approval record; a recommendation is not an executed action.
 
 Original notebooks, numbers and source files remain unchanged as provenance.
