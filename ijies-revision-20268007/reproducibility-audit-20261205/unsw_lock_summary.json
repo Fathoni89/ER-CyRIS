@@ -1,0 +1,104 @@
+{
+  "status": "FROZEN_SPLIT_NO_MODEL_NO_HOLDOUT_EVALUATION",
+  "protocol_id": "UNSW_C2_FILE2_V1",
+  "sources": {
+    "file1": {
+      "filename": "UNSW-NB15_1.csv",
+      "sha256": "7d851bbeabd27894ce39c8e78835c73341fc946652fb7743b9eff193b55eb511",
+      "n": 700001
+    },
+    "file2": {
+      "filename": "UNSW-NB15_2.csv",
+      "sha256": "6130ad02873cc6069ae695cf2844f2e8c2e9a9a1b7532dd82ab8f202757cacf8",
+      "n": 700001
+    }
+  },
+  "prior_exposure": "All 30000 file1 development records were already used as train or test in M0 exploratory 80/20.",
+  "settings": {
+    "seed": 20260926,
+    "holdout_target_n": 4500,
+    "sample_file1_n": 30000,
+    "feature_count": 43,
+    "group_key": "pandas hash of 40 float64 numeric features plus 3 raw string categorical features",
+    "exclusions": [
+      "attack_cat",
+      "dstip",
+      "label",
+      "ltime",
+      "srcip",
+      "stime"
+    ],
+    "split": "group-aware train/calibration/development from file1 30000; no fit on file2",
+    "file2_filter": "exclude groups present in all file1 rows; deduplicate remaining file2 feature groups",
+    "selection": "stratified sample by binary label among filtered unique file2 groups"
+  },
+  "partitions": {
+    "calibration": {
+      "source_file": "UNSW-NB15_1.csv",
+      "n": 6004,
+      "positives": 194,
+      "positive_fraction": 0.03231179213857428,
+      "feature_groups": 5935
+    },
+    "development": {
+      "source_file": "UNSW-NB15_1.csv",
+      "n": 5993,
+      "positives": 184,
+      "positive_fraction": 0.030702486233939598,
+      "feature_groups": 5935
+    },
+    "holdout": {
+      "source_file": "UNSW-NB15_2.csv",
+      "n": 4500,
+      "positives": 123,
+      "positive_fraction": 0.027333333333333334,
+      "feature_groups": 4500
+    },
+    "train": {
+      "source_file": "UNSW-NB15_1.csv",
+      "n": 18003,
+      "positives": 574,
+      "positive_fraction": 0.03188357495972893,
+      "feature_groups": 17805
+    }
+  },
+  "file2_filter_audit": {
+    "rows_sharing_model_feature_group_with_file1": 959,
+    "unique_feature_groups_shared": 179,
+    "rows_duplicate_among_remaining_file2": 67695,
+    "candidate_unique_groups": 631347
+  },
+  "context_audit": {
+    "file1_stime_minmax": [
+      1421927377.0,
+      1421955842.0
+    ],
+    "file2_stime_minmax": [
+      1421955795.0,
+      1424231129.0
+    ],
+    "stime_ranges_overlap": true,
+    "file1_host_count": 45,
+    "file2_host_count": 47,
+    "host_identifiers_shared": 43
+  },
+  "manifest": {
+    "filename": "unsw_locked_split_manifest.csv",
+    "sha256": "3cf3c6254b0e0fc356c73516f1a4c0ae009086eeb28c386b0ef00a5a49e532fe",
+    "row_count": 34500
+  },
+  "runtime": {
+    "python": "3.13.15",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1"
+  },
+  "not_validated": [
+    "host/time independence",
+    "M1-M4 framework implementation",
+    "H1-H5",
+    "gate q_e",
+    "risk or response M5-M6"
+  ],
+  "holdout_rule": "Do not inspect or evaluate file2 holdout for tuning. New protocol required if inspected before freeze."
+}
