@@ -1,94 +1,64 @@
 # ER-CyRIS — Explainable and Reliable Cyber-Risk Incident Response
 
-Research repository for the dissertation **“Explainable and Reliable Cyber-Risk Incident Response (ER-CyRIS) untuk Sistem Informasi Organisasi.”** The current research direction is to design an explainable AI framework that connects source-aware evidence, detection, explanation reliability, conditional organizational risk, and authorized incident response. A high detector score or a SHAP attribution is not by itself a verified threat, risk estimate, or permission to act.
+ER-CyRIS is a dissertation research framework for qualifying log-derived alerts before conditional organizational risk assessment and response recommendation. It defines what evidence each decision needs, records why an alert is forwarded or held, and identifies when a decision cannot proceed. A detector score or SHAP attribution does not, on its own, verify a threat, establish organizational risk, or authorize action.
 
-## Research sequence and evidence status
+Start with the [IJIES research artifacts](ijies-revision-20268007/) for the current framework manuscript or with the [research archives](#research-sequence-and-evidence) for prior experiments. The repository contains specifications, reference checks, archived experiments and a historical prototype; these provide different kinds of evidence.
 
-| Stage | Work | What the archive supports |
+## Current framework manuscript and reproducibility
+
+**ER-CyRIS: An Auditable Framework for Cybersecurity Alert Triage, Conditional Risk Assessment, and Governed Response** — IJIES manuscript **20268007**, under revision. This is the M1–M6 design manuscript. It is distinct from the published IJEECS preprocessing article and is not listed as a publication.
+
+| Artifact | What it supports |
+| --- | --- |
+| [Constructed routing checks](ijies-revision-20268007/) | Reference implementations, fixtures, expected and recorded outcomes, and instructions for selected qualification and organizational handoff checks using supplied inputs. |
+| [Table 8 reproduction and M3 source audit](ijies-revision-20268007/reproducibility-audit-20261205/) | The original UNSW-NB15 split manifest, protocol summary, archived results, paired candidate-level export, reconstruction script, and recorded outputs. The public M3 lineage summary documents the recorded module version; underlying historical institutional case archives remain restricted. |
+| [Verified repository snapshot](https://github.com/Fathoni89/ER-CyRIS/tree/3252bc80f8089291d1e53fb10cfc59cc59739e20/ijies-revision-20268007) | A commit-pinned snapshot containing both packages. Cite the commit for the files used, rather than the moving `main` branch. |
+
+The Table 8 script reconstructs reported results from archives and checks paired outputs for 550 candidate rows across four conditions. It does not retrain the detectors, repeat preprocessing or SHAP, or provide an independent test of revised M4.
+
+## Research sequence and evidence
+
+| Stage | Role | Evidence boundary |
 | --- | --- | --- |
-| Pre-research | Two systematic literature reviews identify limitations in ML-based security risk management and the use of XAI beyond model interpretation. | Motivation and research gap, not validation of the proposed framework. |
-| Cycle 1 / RM1 | Controlled baselines, operational stress tests, SHAP diagnostics, and mapping of W1–W6. | Weaknesses under specified datasets, models, splits and perturbations; W3 is algorithmic alert inflation, not observed analyst fatigue. |
-| Cycle 2 / RM2 | Design the **entire M1–M6 framework**, including inputs, rules and failure states for M5 risk translation and M6 governed response. Assess available technical components with bounded experiments. | Design specification and limited technical evidence; organizational risk/response effectiveness remains unproved. |
-| Cycle 3 | Test frozen interfaces on independently checked log, threat, asset, policy and action records, when available. | The existing v3.5 notebook/dashboard and its metrics are historical prototype evidence, not automatic validation of the revised M1–M6 chain. |
+| Pre-research | Two literature reviews identify gaps in ML-based security risk management and in the use of XAI beyond model interpretation. | Motivation and requirements for the design. |
+| [Cycle 1](cycle-1/) | Benchmark and stress testing, operational weakness mapping (W1–W6), and SHAP-guided failure diagnostics. | Technical evidence under specified conditions. Algorithmic alert inflation is not measured analyst fatigue. |
+| [Cycle 2](cycle-2/) | Preprocessing and explanation experiments inform the design of the full M1–M6 framework and its failure states. | The published IJEECS ablations and the historical UNSW qualification test address specific technical questions. The IJIES manuscript documents the broader framework design and bounded implementation checks. |
+| [Cycle 3](cycle-3/) | Historical institutional prototype, SIUTER retrospective checks, and governance materials. | Historical prototype and retrospective evidence. Independent evaluation of the revised rule, comparative reconstruction by analysts, and organizational risk/response validation remain separate tasks. |
 
-**Important distinction:** The published IJEECS paper studies dual-view preprocessing, M0–M4 *ablation configurations*, and Feature Stability Score (FSS). Those M0–M4 labels are **not** architectural M1–M4. A separate framework-design paper is being prepared to address the broader Cycle 2 objective; it is not listed as published here.
+**Keep the module labels separate.** M0–M4 in the IJEECS paper are preprocessing ablation configurations. They are not the architectural M1–M4 below. The historical M1–M7 prototype labels also do not map one-to-one to the current M1–M6 framework. Its M7 → M3 arrow describes proposed feedback rather than demonstrated automatic retraining.
 
-## Current ER-CyRIS framework (specified in Cycle 2)
+## M1–M6 decision contracts
 
-| Module | Contract | State of evidence |
+| Module | Contract |
+| --- | --- |
+| **M1 — Context and Evidence Intake** | Preserve source identity, time, observation unit, representation version, and data conditions. Feature completeness `q_e` is separate from verified provenance. |
+| **M2 — Robust Detection** | Use a versioned detector, preprocessing, and threshold to identify candidates and calculate detector margin. An invalid or unavailable detector result gives `DETECTION_UNAVAILABLE`, rather than `no_alert`. |
+| **M3 — Explanation Reliability** | Record the explanation target and background and report local diagnostics under specified probes, including undefined or unavailable results. Local consistency and global FSS measure different properties; neither alone establishes explanation fidelity. |
+| **M4 — Alert Qualification** | A valid non-candidate gives `no_alert`. For candidates, evaluate source, completeness, detector margin, and explanation evidence to assign `accept`, `warn`, or `abstain` with reasons. Only `accept` can enable M5. |
+| **M5 — Risk Translation** | Compute a conditional ordinal risk band only when the required threat evidence, time-valid asset, approved scenario and likelihood, confidentiality/integrity/availability impacts, and risk policy are supported. Otherwise record the reason and a noncomputable state. |
+| **M6 — Governed Response and Feedback** | Use the applicable approved playbook to recommend a response when prerequisites are met. Keep recommendation, authorization, execution, and observed outcome distinct; action execution is external to the reference implementation. |
+
+In the four archived UNSW-NB15 comparisons, the earlier explanation condition did not alter the accepted set relative to margin alone. In the retrospective SIUTER comparison, adding the explanation condition moved two of 46 candidates from `accept` to `warn` when source requirements were assumed satisfied. The two analyses use different conditions and do not establish that revised M4 improves triage or reduces false alerts. Constructed M5/M6 scenarios check rule behavior; they do not measure organizational outcomes.
+
+## Dashboard and data handling
+
+The [Cycle 3 prototype dashboard](https://ercyris-bukti-siklus3.fathoni-ee4.workers.dev/) presents historical research outputs. It is not evidence of end-to-end operational validation. Some archived outputs label a metric `PR_AUC` even when the producing function is `average_precision_score`; verify the function and report Average Precision (AP) where appropriate.
+
+The IJIES reproduction subpackage is separate from the historical Cycle 3 archive. Consult the [public data boundary](docs/PUBLIC_DATA_BOUNDARY.md) before reusing or redistributing legacy institutional artifacts. Public visibility does not establish that row-level derivatives, assessment material, or other institutional records have been cleared for reuse.
+
+## Publications and citations
+
+| Output | Publication record | Role |
 | --- | --- | --- |
-| **M1 — context and evidence intake** | Keep source, time, observation unit, transformation version and missingness with the log features. | In an earlier UNSW test, `q_e` measured only completeness of 43 features; it did not verify provenance or asset context. |
-| **M2 — robust detection** | Use versioned model, preprocessing, threshold and operating condition to produce a candidate alert and detector margin. | Prior model and perturbation experiments are bounded technical evidence. An uncalibrated `predict_proba` score is not organizational incident likelihood. |
-| **M3 — explanation reliability** | Record SHAP target/background and local diagnostics with unavailable states. | Global top-k FSS and local diagnostics are different tests. Neither proves explanation fidelity or the correct threat subtype by itself. |
-| **M4 — evidence qualification** | Apply separate source, detector and explanation checks; issue `no_alert`, `accept`, `warn` or `abstain` with a reason. | On the earlier second UNSW file, the historical SHAP condition added no exclusion from the accepted set beyond margin-only in the reported strata; `q_e` was logged but not a veto. A revised rule requires new confirmatory data. |
-| **M5 — threat-to-risk translation** | Require an independently auditable threat class, time-valid asset, unique approved scenario/likelihood, CIA impacts and versioned risk bands. | Rules and missing-input outcomes are specified in Cycle 2. If inputs fail, return `RISK_NOT_COMPUTABLE` with a reason; no fabricated numeric risk. |
-| **M6 — governed response** | Match a valid M5 case to a unique approved playbook; distinguish recommendation, role authorization, actual action and outcome. | Rules are specified in Cycle 2. No approval or policy match means no automatic execution; effectiveness needs independently observed records. |
+| IEEE ICAISD and IEEE CITSM, 2025 | [ICAISD SLR](https://doi.org/10.1109/ICAISD68166.2025.11385757) · [CITSM SLR](https://doi.org/10.1109/CITSM67730.2025.11291277) | Research gap. |
+| MATRIK 25(3), 2026, pp. 491–508 | [Published](https://doi.org/10.30812/matrik.v25i3.6147) | Cycle 1 operational weakness mapping. |
+| JUTIF 7(5), 2026, pp. 4148–4163 | [Published 10 October 2026](https://doi.org/10.52436/1.jutif.2026.7.5.5711) | Cycle 1 SHAP failure casebook and SOC triage rationale. |
+| IJEECS 43(3), 2026, pp. 871–879 | [Published](https://doi.org/10.11591/ijeecs.v43.i3.pp871-879) | Cycle 2 dual-view preprocessing and global feature-set stability. |
 
-The unit of analysis moves from **observation → candidate alert → qualified alert → verified threat–asset scenario → recommendation → authorized action**. Examples built from assumed M5/M6 inputs illustrate the calculation but are not measured outcomes.
+Cite the study that produced the result; for the current IJIES work, identify manuscript 20268007 as a manuscript under revision and give the commit-pinned artifact link.
 
-## Publication status
-
-| Output | Current record | Role in this dissertation |
-| --- | --- | --- |
-| IEEE ICAISD 2025 and IEEE CITSM 2025 | [SLR 1](https://doi.org/10.1109/ICAISD68166.2025.11385757) · [SLR 2](https://doi.org/10.1109/CITSM67730.2025.11291277) | Research gap. |
-| MATRIK 25(3), 2026 | [Published](https://doi.org/10.30812/matrik.v25i3.6147) | Operational weakness mapping, Cycle 1. |
-| JUTIF 7(5), 2026 | Accepted / in press per the acceptance record below | SHAP failure casebook and diagnostic rationale, Cycle 1. |
-| **IJEECS 43(3), 2026, pp. 871–879** | **[Published; DOI 10.11591/ijeecs.v43.i3.pp871-879](https://doi.org/10.11591/ijeecs.v43.i3.pp871-879)** | Prior preprocessing/representation evidence within Cycle 2; **not** validation of the complete M1–M6 architecture. |
-| New Cycle 2 framework-design paper | In preparation | Will present the M1–M6 framework and its bounded evidence; no publication claim. |
-
-## Artifact guide
-
-- [Cycle 1](cycle-1/): notebooks, stress tests, weakness mapping, figures and results.
-- [Cycle 2](cycle-2/): published preprocessing ablations plus later technical probes and fixed-protocol gate notebooks. Historical M0–M4 source files remain unchanged to preserve reproducibility.
-- [Cycle 3](cycle-3/): historical institutional v3.5 prototype, notebook, derived results, dashboard source and a separate governance instrument.
-- [Cycle 3 live dashboard](https://ercyris-bukti-siklus3.fathoni-ee4.workers.dev/): presentation of historical prototype outputs; not a claim of full organizational validation.
-
-Some historical material uses the older **M1–M7** labels or an **M7 → M3** feedback arrow. They do not map one-to-one to the current M1–M6 modules, and the arrow does not demonstrate automatic retraining or a closed loop.
-
-Archived columns called `PR_AUC` may contain scikit-learn **Average Precision (AP)**; confirm the producing function in the relevant notebook. Do not silently interpret those figures as trapezoidal area under the precision–recall curve.
-
-## Scope and data handling
-
-Publication of a detector score does not establish attack-class accuracy, organizational risk validity, policy compliance or a successful response. M4's revised marginal benefit must be evaluated on data not used to change its rule; the already examined second UNSW file cannot serve as its independent confirmation. Expert questionnaires, if used, are supplementary governance evidence rather than the primary reference for technical risk/response correctness.
-
-**Release review required:** existing `cycle-3/results/` includes event-level institutional CSV material, although earlier repository text said no such records were public. Preserve controlled originals for research audit and review each public file for identifiers, timestamps, event text and answer-key content before further distribution. Removing a file in a new commit would not erase its prior Git history. No files are deleted by this README update.
-
-## Citation records and original publication details
-
-The records below preserve the paper titles, bibliography and acceptance documentation. IJEECS metadata has been corrected to its published volume, pages and DOI.
-
-# 📑 Publication Records
-
-Full bibliographic records, contribution notes, BibTeX entries, and verbatim transcriptions of the acceptance letters.
-
-**Author team (all outputs):** Fathoni Mahardika (Universitas Sebelas April, Sumedang) · Ema Utami · Kusrini · Ferry Wahyu Wibowo (Universitas Amikom Yogyakarta)
-### SLR — First review (IEEE ICAISD 2025)
-
-**Status:** ✅ Published
-
-**Title:** A Systematic Literature Review on Machine Learning-Based Information Security Risk Management for Higher Education Institutions
-
-**Conference:** 2025 IEEE International Conference on Advanced Information Scientific Development (ICAISD)
-**Location:** Jakarta, Indonesia
-**Publisher:** IEEE
-**Date added to IEEE Xplore:** 4 November 2025
-**Pages:** 84–89
-**Electronic ISBN:** 979-8-3315-7499-4
-**DOI:** [10.1109/ICAISD68166.2025.11385757](https://doi.org/10.1109/ICAISD68166.2025.11385757)
-**Article URL:** <https://ieeexplore.ieee.org/document/11385757>
-
-**Contribution to ER-CyRIS.** Establishes the contextual gap. From an initial pool of 316
-publications, 38 peer-reviewed studies are synthesised and 10 are analysed further on reported
-performance. The review maps emerging trends — hybrid machine-learning models, Explainable AI,
-and semi-supervised approaches — and shows that work targeting higher-education institutions
-specifically remains limited. It proposes the direction that the dissertation then follows: a
-scalable, privacy-aware risk-management framework fitted to the constraints of academic
-institutions.
-
-**Author keywords:** Systematic Literature Review · Machine Learning · Risk Management ·
-Clustering · Explainable AI · Higher Education
-
-#### BibTeX
+<details>
+<summary>BibTeX for the published studies</summary>
 
 ```bibtex
 @inproceedings{mahardika2025slrisrm,
@@ -102,39 +72,6 @@ Clustering · Explainable AI · Higher Education
   doi       = {10.1109/ICAISD68166.2025.11385757},
   isbn      = {979-8-3315-7499-4}
 }
-```
-
----
-
-### SLR — Second review (IEEE CITSM 2025)
-
-**Status:** ✅ Published
-
-**Title:** Towards Transparent Cyber Threat Detection: A Systematic Literature Review on the Role of Explainable AI (XAI) in Information Security Risk Management (2018–2025)
-
-**Conference:** 2025 13th International Conference on Cyber and IT Service Management (CITSM)
-**Location:** Jakarta, Indonesia
-**Publisher:** IEEE
-**Date added to IEEE Xplore:** 25 September 2025
-**Pages:** 1–4
-**Electronic ISBN:** 979-8-3315-7585-4
-**DOI:** [10.1109/CITSM67730.2025.11291277](https://doi.org/10.1109/CITSM67730.2025.11291277)
-**Article URL:** <https://ieeexplore.ieee.org/document/11291277>
-
-**Contribution to ER-CyRIS.** Establishes the methodological gap. Following PRISMA, the review
-examines how Explainable AI is applied within information security risk management and finds a
-growing use of SHAP and LIME for interpreting threat-detection models. It also finds that these
-techniques are seldom integrated into holistic, real-time risk-management frameworks, especially
-in institutional settings such as higher education. That unmet integration is the design problem
-ER-CyRIS addresses: carrying explanation forward from model output into risk interpretation,
-risk judgment, and accountable human authority.
-
-**Author keywords:** Explainable AI · Systematic Literature Review · Information Security Risk
-Management · Cyber Threat Detection · Transparency · SHAP
-
-#### BibTeX
-
-```bibtex
 @inproceedings{mahardika2025slrxai,
   author    = {Mahardika, Fathoni and Utami, Ema and Kusrini and Wibowo, Ferry Wahyu},
   title     = {Towards Transparent Cyber Threat Detection: A Systematic Literature Review on the Role of Explainable {AI} ({XAI}) in Information Security Risk Management (2018-2025)},
@@ -146,31 +83,6 @@ Management · Cyber Threat Detection · Transparency · SHAP
   doi       = {10.1109/CITSM67730.2025.11291277},
   isbn      = {979-8-3315-7585-4}
 }
-```
-
----
-
-### Cycle 1 — First output (MATRIK)
-
-**Status:** ✅ Published
-
-**Title:** Operational Weakness Mapping of Machine Learning–Based Intrusion Detection Systems under Realistic Deployment Scenarios
-
-**Journal:** MATRIK: Jurnal Manajemen, Teknik Informatika dan Rekayasa Komputer
-**Publisher:** Universitas Bumigora, Mataram, Indonesia
-**Accreditation:** Sinta 2
-**Volume / Issue:** Vol. 25, No. 3 (July 2026)
-**Pages:** 491–508
-**DOI:** [10.30812/matrik.v25i3.6147](https://doi.org/10.30812/matrik.v25i3.6147)
-**Article URL:** <https://journal.universitasbumigora.ac.id/matrik/article/view/6147>
-
-**Contribution to ER-CyRIS.** Establishes the weakness-mapping evidence that motivates the framework. Supervised detectors (Random Forest, XGBoost) are compared against unsupervised baselines (Isolation Forest, LOF / kNN-distance, DBSCAN) across four public datasets — CICIDS2017, CICIDS2018, UNSW-NB15, and RanSMAP — under realistic deployment perturbations. The article reports near-perfect baseline performance that degrades sharply under minor Gaussian noise, and argues that evaluation must extend beyond accuracy benchmarking to robustness, interpretability, and alert management. This finding is the empirical basis for treating the detector as a producer of evidence rather than as a decision authority.
-
-**Mapped repository artifacts:** [`cycle-1/`](cycle-1/)
-
-#### BibTeX
-
-```bibtex
 @article{mahardika2026weakness,
   author  = {Mahardika, Fathoni and Utami, Ema and Kusrini and Wibowo, Ferry Wahyu},
   title   = {Operational Weakness Mapping of Machine Learning--Based Intrusion
@@ -183,32 +95,6 @@ Management · Cyber Threat Detection · Transparency · SHAP
   doi     = {10.30812/matrik.v25i3.6147},
   url     = {https://journal.universitasbumigora.ac.id/matrik/article/view/6147}
 }
-```
-
----
-
-### Cycle 1 — Second output (JUTIF)
-
-**Status:** 🕓 Accepted — scheduled for publication
-
-**Title:** Operational Diagnostics for Intrusion Detection: SHAP-Guided Failure Casebook and SOC Triage Rationale with XGBoost and RandomForest
-
-**Journal:** JUTIF — Jurnal Teknik Informatika
-**Publisher:** Universitas Jenderal Soedirman (UNSOED), Purbalingga, Indonesia
-**Accreditation:** Sinta 2 — Decree of the Director General of Higher Education, Research, and Technology No. 177/E/KPT/2024
-**P-ISSN:** 2723-3863 · **E-ISSN:** 2723-3871
-**Scheduled issue:** Volume 7, Number 5 — October 2026
-**Letter of Acceptance:** No. 5711/LoA/JUTIF/II/2026, dated 24 February 2026
-**Signed by:** Dr. Ir. Lasmedi Afuan, S.T., M.Cs., IPM. (Chief Editor)
-**Journal URL:** <http://jutif.if.unsoed.ac.id>
-
-**Contribution to ER-CyRIS.** Develops the SHAP-guided failure casebook and the SOC triage rationale. Where the MATRIK article establishes *that* detectors fail under realistic conditions, this article establishes *how those failures can be read* — turning model errors into diagnosable, explainable cases that a security analyst can act on. It supplies the explainability layer of the framework.
-
-**Mapped repository artifacts:** [`cycle-1/`](cycle-1/)
-
-#### BibTeX
-
-```bibtex
 @article{mahardika2026diagnostics,
   author  = {Mahardika, Fathoni and Utami, Ema and Kusrini and Wibowo, Ferry Wahyu},
   title   = {Operational Diagnostics for Intrusion Detection: {SHAP}-Guided Failure
@@ -217,36 +103,11 @@ Management · Cyber Threat Detection · Transparency · SHAP
   volume  = {7},
   number  = {5},
   year    = {2026},
-  note    = {In press. Accepted 24 February 2026, LoA No. 5711/LoA/JUTIF/II/2026},
+  pages   = {4148--4163},
+  doi     = {10.52436/1.jutif.2026.7.5.5711},
+  url     = {https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/5711},
   issn    = {2723-3871}
 }
-```
-
----
-
-### Cycle 2 (IJEECS)
-
-**Status:** ✅ Published — Vol. 43, No. 3, 2026, pp. 871–879
-
-**Title:** Dual View Explainability-aware Log Preprocessing for Robust Anomaly Detection toward ER-CyRIS
-
-**Journal:** IJEECS — Indonesian Journal of Electrical Engineering and Computer Science
-**Publisher:** Institute of Advanced Engineering and Science (IAES)
-**Indexing:** Check current SINTA and Scopus records separately; publication is documented at the journal article page.
-**P-ISSN:** 2502-4752 · **E-ISSN:** 2502-4760
-**Paper ID:** #46518
-**Acceptance date:** 19 August 2026
-**Published in:** Vol. 43, No. 3 (2026), pp. 871–879
-**DOI:** [10.11591/ijeecs.v43.i3.pp871-879](https://doi.org/10.11591/ijeecs.v43.i3.pp871-879)
-**Article URL:** <https://ijeecs.iaescore.com/index.php/IJEECS/article/view/46518>
-
-**Contribution to ER-CyRIS.** Presents the dual-view (Semantic View + Contextual Deviation View) log preprocessing pipeline, the M0–M4 ablation across four datasets, and the Feature Stability Score (FSS) as a diagnostic stability criterion. Its M0–M4 names are experimental preprocessing configurations, not the architectural M1–M4 defined in the subsequent framework design. FSS measures selected global feature-set overlap; it does not by itself establish local explanation fidelity or effectiveness of the complete framework.
-
-**Mapped repository artifacts:** [`cycle-2/`](cycle-2/)
-
-#### BibTeX
-
-```bibtex
 @article{mahardika2026dualview,
   author  = {Mahardika, Fathoni and Utami, Ema and Kusrini and Wibowo, Ferry Wahyu},
   title   = {Dual View Explainability-aware Log Preprocessing for Robust Anomaly
@@ -262,45 +123,12 @@ Management · Cyber Threat Detection · Transparency · SHAP
 }
 ```
 
----
+</details>
 
-### Cycle 3 — In preparation
+<details>
+<summary>Historical acceptance records (IJEECS and JUTIF)</summary>
 
-Cycle 3 contains an institutional prototype, scenario-oriented risk mapping, near-real-time benchmarking, and a separate governance instrument. These historical artifacts do not alone validate every interface of the current M1–M6 architecture, the revised M4 gate, or organizational risk and response effectiveness.
-
-Manuscript preparation is in progress. This section will be updated when a submission or acceptance record exists.
-
----
-
-### How the publications map to the framework layers
-
-| ER-CyRIS layer | Established by | Venue |
-| :------------- | :------------- | :---- |
-| Research gap — ML-based ISRM in higher education is under-served | SLR, first review | IEEE ICAISD 2025 |
-| Research gap — explanation rarely reaches real-time risk decisions | SLR, second review | IEEE CITSM 2025 |
-| Problem evidence — detector fragility under realistic conditions | Cycle 1, first output | MATRIK |
-| Explainability — failure casebook and triage rationale | Cycle 1, second output | JUTIF |
-| Prior evidence — dual-view preprocessing and global feature-set stability diagnostics | Cycle 2 | IJEECS (published, 2026) |
-| M1–M6 architecture — interface and rule specification, including M5–M6 | Cycle 2 framework-design manuscript | In preparation; distinct from IJEECS |
-| Conditional framework evaluation with independently checked organizational records | Cycle 3 | Current prototype evidence is bounded; complete validation not established |
----
-
-### Verification
-
-* the DOI resolvers for the three published outputs:
-  <https://doi.org/10.1109/ICAISD68166.2025.11385757>,
-  <https://doi.org/10.1109/CITSM67730.2025.11291277>, and
-  <https://doi.org/10.30812/matrik.v25i3.6147>, and
-  <https://doi.org/10.11591/ijeecs.v43.i3.pp871-879>;
-* the IEEE Xplore record pages: <https://ieeexplore.ieee.org/document/11385757> and
-  <https://ieeexplore.ieee.org/document/11291277>;
-* the journal article page: <https://journal.universitasbumigora.ac.id/matrik/article/view/6147>;
-
-Accepted-but-unpublished items are marked as such throughout this repository, and no claim of publication is made for them until the corresponding issue is released.
-
----
-
-## 📄 Acceptance Letter Transcriptions
+These transcriptions document prior acceptance notices; the publication table above gives the current records.
 
 ### Transcription — IJEECS acceptance notice
 
@@ -336,10 +164,8 @@ Received 19 August 2026 from the IJEECS editorial office.
 >
 > Chief Editor: Dr. Ir. Lasmedi Afuan, S.T., M.Cs., IPM.
 
----
+</details>
 
-## License and Use
+## License
 
-The repository is intended primarily for academic research, transparency, and reproducibility.
-
-Users should cite the corresponding publications and dissertation when using or discussing the research artifacts.
+See [LICENSE](LICENSE) for the MIT terms that apply to repository code. The license does not cover the institutional SIUTER/SIAKAD dataset.
