@@ -1,7 +1,7 @@
 # Additional reproducibility audit for IJIES manuscript 20268007
 
 Prepared 5 December 2026. This is an additive package; it does not replace historical artifacts.
-It has not yet been uploaded to GitHub. Do not cite a live URL for this package until upload and commit verification.
+Do not cite a live URL for this package until upload and commit verification.
 
 ## 1. Reconstruct the archived Table 8
 
