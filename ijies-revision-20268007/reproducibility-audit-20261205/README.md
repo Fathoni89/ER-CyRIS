@@ -65,5 +65,4 @@ It does not generate Table 8; use the separate command above.
 Suggested additive repository location: ijies-revision-20268007/reproducibility-audit-20261205/.
 After upload, use the actual new commit SHA in manuscript, Supplement and response-letter URLs.
 Do not use the old snapshot SHA as a link to these new files, which are absent from that snapshot.
-This package partially addresses reproducibility; full split-manifest recovery and full-pipeline reproduction remain unresolved.
-It supplies no new independent revised-M4 evaluation or comparative analyst reconstruction study.
+The original split manifest has been recovered, and its SHA-256 matches the value recorded for the Table 8 experiment. The package supports reconstruction of Table 8 from archived outputs; the full experimental pipeline has not been rerun.
