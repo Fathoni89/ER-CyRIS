@@ -1,0 +1,5 @@
+model,condition,detector_F1_from_archived_confusion,detector_AP_archived_only,candidates,margin_accept,gate_accept,accepted_TP,accepted_FP,gate_warn,gate_abstain,accepted_members_identical
+XGBoost,clean,0.8315412186379928,0.9536556737074532,156,71,71,70,1,85,0,True
+XGBoost,synthetic_missing,0.7421875,0.8832523968250374,133,41,41,40,1,92,0,True
+RandomForest,clean,0.8735632183908046,0.9552776185635089,138,62,62,61,1,75,1,True
+RandomForest,synthetic_missing,0.7886178861788617,0.9012465966807645,123,22,22,22,0,100,1,True

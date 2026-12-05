@@ -1,0 +1,53 @@
+{
+  "audit_type": "HISTORICAL_SOURCE_LINEAGE_AND_STORED_VALUE_CHECK",
+  "new_independent_evaluation": false,
+  "recorded_m3_sha256": "43ac12c4aa086a31b03542026effe0f7ba58b0480ac77fad6ae1c2c173704b30",
+  "observed_m3_sha256": "43ac12c4aa086a31b03542026effe0f7ba58b0480ac77fad6ae1c2c173704b30",
+  "recorded_source_hash_matches": true,
+  "recorded_input_hashes": {
+    "laravel.log.gz": "5ff913ef0a3565a505e029ca123c4c7c256353e5c71213693683c5e587bd86cf",
+    "siuter_log_to_dataset.py": "0fba51ab64c6e16a54bd397e4f2e5c8fdf8de2c02083a606da428429711ef502",
+    "ercyris_siklus3_corrected_validation_v2_outputs.zip": "061f1d63f477ab14a0158724cd0ba8428d8520a414c1f4bb003723ab4ae537e6",
+    "siuter_dataset.csv": "38bdd950cdab6fd5fc0c57cea1a408d4a3e7da326c6d5bbbf127bea2b81d4900",
+    "cek_reproduksi.py": "121474b9cf301061f165bcb1455d318ca40f73f207d9a63073358eac03840ec8",
+    "m3_m4.py": "43ac12c4aa086a31b03542026effe0f7ba58b0480ac77fad6ae1c2c173704b30"
+  },
+  "source_semantics": {
+    "J": "Top-k absolute attribution set Jaccard; lower-index tie break",
+    "B": "1 - sum(abs(phi - probe)) / (sum(abs(phi)) + sum(abs(probe)))",
+    "S": "Sign agreement on the union top-k restricted to nonzero pairs",
+    "x": "Arithmetic mean of defined J, B and S; no undefined imputation",
+    "equation_relation": "Matches proposed diagnostics (3)-(5), not old UNSW (5a)-(5d)"
+  },
+  "stored_rows": 46,
+  "stored_all_components_defined": true,
+  "maximum_abs_stored_x_minus_component_mean": 2.220446049250313e-16,
+  "recorded_source_unverified_counts": {
+    "abstain": 46
+  },
+  "assumed_source_baseline_counts": {
+    "accept": 46
+  },
+  "assumed_source_with_m3_counts": {
+    "accept": 44,
+    "warn": 2
+  },
+  "selected_attribution_cases_checked": 5,
+  "maximum_abs_selected_recalculation_difference": 1.1102230246251565e-16,
+  "input_hashes": {
+    "hasil_pilot_oktober_agregat/m3_m4.py": "43ac12c4aa086a31b03542026effe0f7ba58b0480ac77fad6ae1c2c173704b30",
+    "kasus_46_RESTRICTED/hasil/hasil_pilot.json": "6edf2e5c1a0cdf2b556e4d2a298cb70f13885e35c234d62aed509004513c82ef",
+    "kasus_46_RESTRICTED/hasil/kasus_pseudonim_RESTRICTED.csv": "6f4a500902badf069c19492e799f642afed8e722a2f543cf476211ae4d8ee31d",
+    "shap_5_kasus_RESTRICTED/hasil/shap_5_kasus_RESTRICTED.csv": "906abb075c4afbc667cf537ab9a201dd455b972e9ac7b449b4ab4409691d12d8",
+    "shap_5_kasus_RESTRICTED/hasil/ringkasan_5_kasus_RESTRICTED.csv": "95a084b303101e931eec7c84b85bddebb201d8c4c1c7c30fa8b997dfbb4cc321"
+  },
+  "limits": [
+    "No model, preprocessing, raw-log conversion or SHAP calculation was rerun.",
+    "The 46-row execution record documents use of the matching module hash; this is a recorded lineage link, not an independently authenticated execution trace.",
+    "Checking x against stored components does not independently verify the original computation of J, B and S for all 46 candidates.",
+    "The five attribution exports are later reconstructions; agreement cannot establish bitwise identity with unarchived original pilot vectors.",
+    "The complete 38-window runner and its exact per-window random-state handling have not been recovered in the inspected four archives.",
+    "The archived single-window pilot.py uses k=10, seed=20261103, sigma=0.01, clipping [0,1], nonbinary transformed inputs and raw-margin tree_path_dependent SHAP; this alone does not establish every multiwindow execution setting.",
+    "This audit does not meet the request for independent revised-M4 evaluation or comparative decision reconstruction."
+  ]
+}
